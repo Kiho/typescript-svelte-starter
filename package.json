@@ -37,7 +37,7 @@
     "express": "^4.16.3",
     "rimraf": "^2.6.2",
     "roadtrip": "^0.6.1",
-    "svelte": "2.16.0",
+    "svelte": "5.53.5",
     "svelte-formgrid": "0.3.3",
     "svelte-loader": "~2.11.0",
     "ts-loader": "^5.3.2",
